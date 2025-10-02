@@ -1,1 +1,4 @@
-# egyptian_real_estate_pricing
+# Egyptian Real Estate Pricing
+The goal of this project is to develop predictive models for housing prices in Egypt based on a dataset from Kaggle. Accurate house price prediction is valuable for buyers, sellers and realtors, as it can inform decisions and market analysis.
+The dataset contains approximately 20,000 real estate property listings containing the relevant features: price, location (neighbourhood/governorate), property type, size, number of bedrooms and number of bathrooms. This project explores multiple machine learning approaches, including tree-based models and a neural network. These were used also to identifty the key factors driving prices. The workflow includes data cleaning, exploration and preprocessing, model training, evaluation and comparison.
+The dataset can be found on Kaggle at https://www.kaggle.com/datasets/hassankhaled21/egyptian-real-estate-listings.
